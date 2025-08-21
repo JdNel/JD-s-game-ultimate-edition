@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="JD New Start Dte year 11 16/06/2025"
-run/main_scene="uid://dcs8en7thflnw"
+run/main_scene="uid://5jnhs2fjf346"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="res://icon.svg"
 
